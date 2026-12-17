@@ -1,4 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Dartist Widgets</string>
-    <string name="widget_description">Widget personnalisé depuis le Studio Dartist</string>
+    <string name="widget_description">Horloge, date et batterie personnalisées depuis le Studio Dartist, un style par widget</string>
 </resources>

@@ -1,11 +1,66 @@
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
-    android:orientation="vertical" android:gravity="center_vertical" android:padding="14dp"
-    android:background="@drawable/widget_background">
-    <TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="DARTIST" android:textColor="#B8C5CC" android:textSize="10sp" android:letterSpacing="0.12" />
-    <TextClock android:id="@+id/widget_time" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:format12Hour="h:mm" android:format24Hour="HH:mm" android:textColor="#F4F7F8" android:textSize="32sp" android:fontFamily="sans" android:textStyle="bold" />
-    <TextView android:id="@+id/widget_date" android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:text="Lundi 2 novembre" android:textColor="#B8C5CC" android:textSize="11sp" />
-</LinearLayout>
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fond dessiné en bitmap par WidgetRenderer (couleur, opacité, arrondi,
+     effet verre selon la configuration de chaque widget). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/widget_background_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_background" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:letterSpacing="0.12"
+            android:maxLines="1"
+            android:text="DARTIST"
+            android:textColor="#8FD8E8"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <!-- TextClock : l'heure se met à jour toute seule, minute par minute. -->
+        <TextClock
+            android:id="@+id/widget_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans"
+            android:format12Hour="h:mm"
+            android:format24Hour="HH:mm"
+            android:maxLines="1"
+            android:textColor="#F4F7F8"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:text="Lundi 2 novembre"
+            android:textColor="#B8C5CC"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/widget_battery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:text="Batterie 82 %"
+            android:textColor="#B8C5CC"
+            android:textSize="11sp" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+{
+  "version": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/dartist-fr/automa/releases/download/companion-v1.2.0/Dartist-Widget-Companion-1.2.0.apk",
+  "sha256": "db29625856b9d5fe2d6ad5bcb1f9d45ec9213c2c85dea0a5925479bb9bfd7a9f",
+  "notes": "Mise à jour directe de l'appli depuis GitHub, sans l'API GitHub : bouton « Mettre à jour l'appli » et vérification à l'ouverture."
+}
